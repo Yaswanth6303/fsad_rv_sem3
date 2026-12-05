@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Component } from "react";
 import Header from "./components/Header";
 
 function Education() {
@@ -20,6 +20,19 @@ function Education() {
     </section>
   );
 }
+<BrowserRouter>
+  <div>
+    <Link to="/">Home</Link>
+    <Link to="/about">About</Link>
+    <Link to="/contact">Contact</Link>
+
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/about" element={<About />} />
+      <Route path="/contact" element={<Contact />} />
+    </Routes>
+  </div>
+</BrowserRouter>;
 
 function Skills() {
   return (
@@ -38,7 +51,7 @@ function Skills() {
   );
 }
 
-class Resume extends React.Component {
+class Resume extends Component {
   render() {
     return (
       <div>
