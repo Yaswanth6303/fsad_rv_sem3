@@ -20,7 +20,6 @@ function Display_Inventory({ inventory, setInventory }) {
   return (
     <div>
       <h1>Inventory Management</h1>
-      // Component 1: Display Inventory
       <table border="1" cellPadding="10">
         <thead>
           <tr>
@@ -46,7 +45,6 @@ function Display_Inventory({ inventory, setInventory }) {
   );
 }
 
-// Component 2: Add Inventory
 function AddInventory({ setInventory }) {
   const [id, setId] = useState("");
   const [name, setName] = useState("");
