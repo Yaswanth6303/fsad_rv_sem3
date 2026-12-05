@@ -1,0 +1,24 @@
+{
+  "name": "employee-api",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "scripts": {
+    "dev": "bun --watch src/index.js",
+    "start": "bun src/index.js",
+    "typecheck": "bun check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "lint:json": "oxlint --format json",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.74.0",
+    "oxlint": "^1.89.0"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
