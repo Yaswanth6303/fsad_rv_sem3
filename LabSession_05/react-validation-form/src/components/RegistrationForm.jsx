@@ -86,6 +86,8 @@ class RegistrationForm extends Component {
             <span className="error">{errors.name}</span>
           </div>
 
+          <br />
+
           <div className="form-group">
             <input
               type="text"
@@ -97,6 +99,8 @@ class RegistrationForm extends Component {
             <span className="error">{errors.email}</span>
           </div>
 
+          <br />
+
           <div className="form-group">
             <input
               type="password"
@@ -107,6 +111,8 @@ class RegistrationForm extends Component {
             />
             <span className="error">{errors.password}</span>
           </div>
+
+          <br />
 
           <button type="submit">Register</button>
 

@@ -87,6 +87,8 @@ function RegistrationForm() {
           <p className="error">{errors.name}</p>
         </div>
 
+        <br />
+
         <div className="form-group">
           <input
             type="email"
@@ -98,6 +100,8 @@ function RegistrationForm() {
           <p className="error">{errors.email}</p>
         </div>
 
+        <br />
+
         <div className="form-group">
           <input
             type="password"
@@ -108,6 +112,8 @@ function RegistrationForm() {
           />
           <p className="error">{errors.password}</p>
         </div>
+
+        <br />
 
         <button type="submit">Register</button>
 
