@@ -1,5 +1,5 @@
 import "./App.css";
-import RegistrationForm from "./components/RegistrationForm";
+import RegistrationForm from "./components/RegistrationSimple";
 
 function App() {
   return (
