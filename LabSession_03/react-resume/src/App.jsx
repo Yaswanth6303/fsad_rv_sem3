@@ -1,5 +1,24 @@
-import React, { Component } from "react";
+import { Component } from "react";
+import { BrowserRouter, Link, Routes, Route } from "react-router-dom";
+
 import Header from "./components/Header";
+
+function Home() {
+  return (
+    <div>
+      <h1>Home Page</h1>
+      <Resume />
+    </div>
+  );
+}
+
+function About() {
+  return <h1>About Page</h1>;
+}
+
+function Contact() {
+  return <h1>Contact Page</h1>;
+}
 
 function Education() {
   return (
@@ -20,19 +39,6 @@ function Education() {
     </section>
   );
 }
-<BrowserRouter>
-  <div>
-    <Link to="/">Home</Link>
-    <Link to="/about">About</Link>
-    <Link to="/contact">Contact</Link>
-
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/about" element={<About />} />
-      <Route path="/contact" element={<Contact />} />
-    </Routes>
-  </div>
-</BrowserRouter>;
 
 function Skills() {
   return (
@@ -65,9 +71,20 @@ class Resume extends Component {
 
 function App() {
   return (
-    <div>
-      <Resume />
-    </div>
+    <BrowserRouter>
+      <div>
+        <nav>
+          <Link to="/">Home</Link> <Link to="/about">About</Link>{" "}
+          <Link to="/contact">Contact</Link>
+        </nav>
+
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+      </div>
+    </BrowserRouter>
   );
 }
 
