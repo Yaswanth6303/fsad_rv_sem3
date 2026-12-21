@@ -1,0 +1,22 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com"
+    },
+    {
+      "id": "2",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@example.com"
+    },
+    {
+      "id": "ef082028-1d8e-407a-90e8-32687bdd0d18",
+      "firstName": "Rahul",
+      "lastName": "Rathod",
+      "email": "mad@gmail.com"
+    }
+  ]
+}

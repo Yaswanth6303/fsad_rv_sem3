@@ -19,4 +19,4 @@ bun install json-server@0.17.4
 }
 ```
 
-bunx json-server --watch src/db/db.json --port 5000
+bunx json-server --watch src/db/db.json --port 3000
