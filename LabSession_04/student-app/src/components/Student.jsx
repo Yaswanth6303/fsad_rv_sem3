@@ -1,11 +1,11 @@
-function Student({ name, email, course }) {
+function Student({ formData }) {
   return (
     <div>
       <h2>Student Details</h2>
 
-      <p>Name: {name}</p>
-      <p>Email: {email}</p>
-      <p>Course: {course}</p>
+      <p>Name: {formData.name}</p>
+      <p>Email: {formData.email}</p>
+      <p>Course: {formData.course}</p>
     </div>
   );
 }

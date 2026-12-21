@@ -71,7 +71,7 @@ function App() {
         <button type="submit">Submit</button>
       </form>
 
-      {submitted && <Student {...formData} />}
+      {submitted && <Student formData={formData} />}
     </div>
   );
 }
