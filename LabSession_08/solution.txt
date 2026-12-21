@@ -56,5 +56,17 @@ db.catalog.aggregate([
         $meta: "textScore"
       }
     }
+  },
+
+  // Stage 3: Sort by relevance score (highest first)
+  {
+    $sort: {
+      score: -1
+    }
+  },
+
+  // Stage 4: Limit results to 2 documents
+  {
+    $limit: 2
   }
 ]);
