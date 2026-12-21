@@ -2,50 +2,76 @@ import { useState } from "react";
 import Student from "./components/Student";
 
 function App() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [course, setCourse] = useState("");
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    course: "",
+  });
+
   const [submitted, setSubmitted] = useState(false);
+
+  const handleChange = (e) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value,
+    });
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    setSubmitted(true);
+  };
 
   return (
     <div>
       <h1>Student Registration Portal</h1>
 
-      <div>
-        <p>Name: </p>
-        <input
-          type="text"
-          placeholder="Enter name"
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-        />
-      </div>
+      <form onSubmit={handleSubmit}>
+        <div>
+          <p>Name:</p>
+          <input
+            type="text"
+            name="name"
+            placeholder="Enter name"
+            value={formData.name}
+            onChange={handleChange}
+            required
+          />
+        </div>
 
-      <div>
-        <p>Email: </p>
-        <input
-          type="email"
-          placeholder="Enter email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-        />
-      </div>
+        <div>
+          <p>Email:</p>
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter email"
+            value={formData.email}
+            onChange={handleChange}
+            required
+          />
+        </div>
 
-      <div>
-        <p>Course: </p>
-        <select value={course} onChange={(e) => setCourse(e.target.value)}>
-          <option value="">Select Course</option>
-          <option value="MCA">MCA</option>
-          <option value="BCA">BCA</option>
-          <option value="B.Tech">B.Tech</option>
-        </select>
-      </div>
+        <div>
+          <p>Course:</p>
+          <select
+            name="course"
+            value={formData.course}
+            onChange={handleChange}
+            required
+          >
+            <option value="">Select Course</option>
+            <option value="MCA">MCA</option>
+            <option value="BCA">BCA</option>
+            <option value="B.Tech">B.Tech</option>
+          </select>
+        </div>
 
-      <br></br>
+        <br />
 
-      <button onClick={() => setSubmitted(true)}>Submit</button>
+        <button type="submit">Submit</button>
+      </form>
 
-      {submitted && <Student name={name} email={email} course={course} />}
+      {submitted && <Student {...formData} />}
     </div>
   );
 }
