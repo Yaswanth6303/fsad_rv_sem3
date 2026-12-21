@@ -51,7 +51,7 @@ function AddInventory({ setInventory }) {
   const [qty, setQty] = useState("");
   const [price, setPrice] = useState("");
 
-  const SubmitEvent = async (e) => {
+  const submitEvent = async (e) => {
     e.preventDefault();
 
     const newItem = {
@@ -79,7 +79,7 @@ function AddInventory({ setInventory }) {
     <div>
       <h1>Inventory Management1</h1>
 
-      <form onSubmit={SubmitEvent}>
+      <form onSubmit={submitEvent}>
         <table>
           <thead>
             <tr>
